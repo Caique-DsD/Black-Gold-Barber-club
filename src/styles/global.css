@@ -1,0 +1,39 @@
+:root{--black:#000;--coal:#12100d;--gold:#b89655;--bone:#ece7dc;--ash:#a39d92;--line:#b8965540;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--black);color:var(--bone);font:300 16px/1.7 Manrope,system-ui,sans-serif}
+h1,h2,h3,.logo,.prices b,.prices strong{font-family:'Bodoni Moda',Didot,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.7rem,7vw,5.6rem)}h2{font-size:clamp(2rem,4.5vw,3.4rem);margin-bottom:1.5rem}h3{font-size:1.4rem}
+p,small{color:var(--ash)}small{display:block}a{color:inherit;text-decoration:none}ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(.8rem + env(safe-area-inset-top)) 5vw .8rem;background:#000e;border-bottom:1px solid var(--line)}
+.logo{font-size:1.6rem;color:var(--gold)}nav{display:flex;gap:2rem;align-items:center}.menu{display:none}
+.btn,.menu{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:0 1.6rem;border:1px solid var(--gold);background:var(--gold);color:#000;font:600 .95rem Manrope,sans-serif;cursor:pointer;transition:background .25s,transform .1s}
+.btn:hover{background:#d2b16d}.btn:active{transform:scale(.97)}.ghost,.menu{background:none;color:var(--bone)}.ghost:hover{background:#b8965522}
+.wrap{max-width:1160px;margin:auto;padding:6rem 5vw}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:center;min-height:88vh;padding-block:3rem}.hero h1{margin:1rem 0 1.5rem}.brand{color:var(--gold)}
+.actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.photo{display:grid;place-items:center;text-align:center;aspect-ratio:4/5;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#3a2f1c,var(--coal) 70%);border:1px solid var(--line);color:var(--ash);font-size:.8rem;padding:1rem}
+.photo img{width:100%;height:100%;object-fit:cover}
+.mirror{border-radius:999px 999px 0 0;outline:1px solid var(--gold);outline-offset:14px;max-height:72vh;width:100%;animation:light 2.4s ease both}
+@keyframes light{from{filter:brightness(.2)}}
+.lead{max-width:38rem;font-size:1.25rem}.mosaic{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin:3rem 0}.mosaic .photo{aspect-ratio:auto;height:360px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;border-block:1px solid var(--line);padding:2rem 0;margin-bottom:6rem}
+.gallery,.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}.gallery .photo:nth-child(2){transform:translateY(2rem)}
+.prices button{display:flex;width:100%;gap:1rem;align-items:baseline;background:none;border:0;border-bottom:1px solid var(--line);color:inherit;font:inherit;text-align:left;padding:1.6rem 0;cursor:pointer}
+.prices b{font-size:clamp(1.25rem,3vw,2rem);display:block}.prices i{flex:1;border-bottom:1px dotted #b8965566}.prices strong{font-size:clamp(1.3rem,3vw,2rem);color:var(--gold);white-space:nowrap}.prices em{font-style:normal;font-size:.85rem;text-decoration:underline}.prices button:hover b{color:var(--gold)}
+.team h3{margin-top:1.2rem}.team .btn{margin-top:1rem;width:100%}
+.booking,.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem;border-top:1px solid var(--line)}
+form,form label{display:flex;flex-direction:column;gap:.4rem}form{gap:1.2rem}
+fieldset{border:0;display:flex;flex-wrap:wrap;gap:.6rem}legend{margin-bottom:.4rem}
+.chip{position:relative}.chip input{position:absolute;opacity:0;inset:0}.chip span{display:block;padding:.7rem 1rem;border:1px solid var(--line);cursor:pointer}.chip input:checked+span{border-color:var(--gold);background:#b8965530}.chip input:focus-visible+span{outline:2px solid var(--gold)}.chip span{pointer-events:none}.chip input{cursor:pointer}
+input,select{width:100%;min-width:0;height:48px;background:var(--coal);border:1px solid var(--line);color:var(--bone);padding:0 .8rem;font:400 16px Manrope,sans-serif}
+output{font:1.8rem 'Bodoni Moda',serif;color:var(--gold)}.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.review{background:var(--coal);border:1px solid var(--gold);padding:1.5rem;display:grid;gap:1rem}
+dl div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.4rem 0}dd{text-align:right;overflow-wrap:anywhere}
+.map{display:grid;place-items:center;min-height:320px;border:1px solid var(--line);background:repeating-linear-gradient(35deg,transparent 0 40px,#b8965518 40px 41px),repeating-linear-gradient(125deg,transparent 0 60px,#b8965518 60px 61px);padding:1rem;text-align:center}
+footer{text-align:center;padding:3rem 1rem 6rem;border-top:1px solid var(--line)}
+.float{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));background:var(--coal);border:1px solid var(--gold);padding:.7rem 1.1rem;border-radius:99px;font-weight:600;font-size:.85rem}
+@media(max-width:800px){.menu{display:inline-flex}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;align-items:stretch;padding:1.5rem 5vw;gap:1rem}nav.open{display:flex}
+.hero,.booking,.contact,.values,.team{grid-template-columns:1fr}.hero{gap:3rem}.wrap{padding-block:4rem}.mosaic{grid-template-columns:1fr}.mosaic .photo{height:240px}.gallery{grid-template-columns:1fr 1fr 1fr;gap:.5rem}.two{grid-template-columns:1fr}.prices em{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media(min-width:801px){header .menu{display:none}}
